@@ -2,64 +2,45 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Selected systems, programming, and course projects.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## [USB Power Delivery simulator](https://github.com/amirhosse-in/pd_sim)
 
-{% else %}
+Software-based USB Power Delivery simulator built on the **ChromiumOS EC TCPMv2 stack**, using **C and Python**.
 
-<!-- Display projects without categories -->
+## [miniNGINX](https://github.com/amirhosse-in/os-project)
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+A simple **HTTP reverse proxy / gateway in C**, developed for the Operating Systems course.
 
-  <!-- Generate cards for each project -->
+## [Computer Structure and Machine Language](https://github.com/amirhosse-in/CSL-Project)
 
-{% if page.horizontal %}
+Course project using **x86, MIPS, and IBM Assembly**.
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+## [Course Crafter](https://github.com/amirhosse-in/CourseCrafter)
+
+A **Python** semester course-planning system with automatic updates from edu.sharif.edu.
+
+## [Civilization V game](https://github.com/AdvancedProgrammingSUT2022/project-group-01)
+
+A **Java** server-client game developed for the Advanced Programming course.
+
+## [State.IO](https://github.com/Fundamentals-of-Programming-2021/project-amirhosse-in)
+
+A game implementation in **C**, with visual and sound effects, developed for the **Fundamentals of Programming (FoP)** course.
+
+## [Solved crackmes](https://github.com/amirhosse-in/solved_crackmes)
+
+My solutions to reverse-engineering challenges from **crackmes.one**.
+
+## [Keylogger](https://github.com/amirhosse-in/keylogger)
+
+A macOS keylogging repository using system event APIs to record key codes.
+
+## [Chrome Dino](https://github.com/amirhosse-in/Chrome-Dino)
+
+A terminal-based take on Chrome Dino, implemented in **C with ncurses**.
+
+More code and repositories are available on [my GitHub profile](https://github.com/amirhosse-in). For my research projects, see [research]({{ '/research/' | relative_url }}).
