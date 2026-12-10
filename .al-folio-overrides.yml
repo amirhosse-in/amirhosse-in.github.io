@@ -7,4 +7,4 @@ overrides:
     upstream_path: assets/css/main.scss
     upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
     local_sha256: b3c2a73235529811ef1d4e437d84379cff61e6c8120317dc9ce4ddd202539ce8
-    acknowledged_at: '2026-12-10'
+    acknowledged_at: "2026-12-10"
